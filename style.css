@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    background: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+section {
+    height: 100vh;
+    text-align: center;
+    padding-top: 150px;
+}
