@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarSales - Контакти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1 class="logo">CarSales</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="contact.html">Контакти</a>
+            <button class="btn btn-primary" onclick="openModal('loginModal')">Вхід</button>
+        </nav>
+    </div>
+</header>
+
+<section class="contact">
+    <div class="container">
+        <h2>Зв'яжіться з нами</h2>
+        <form>
+            <input type="text" placeholder="Ім'я">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Повідомлення"></textarea>
+            <button class="btn btn-primary">Відправити</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CarSales. Всі права захищені.</p>
+    </div>
+</footer>
+
+<!-- Модальне вікно Вхід -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <h2>Вхід</h2>
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="Пароль">
+        <button class="btn btn-primary">Увійти</button>
+        <button class="btn btn-secondary" onclick="closeModal('loginModal')">Закрити</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

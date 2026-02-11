@@ -1,36 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-    <title>Lab 6</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarSales - Головна</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h2>Logo</h2>
-    <nav>
-        <a href="#">Головна</a>
-        <a href="#">Про нас</a>
-        <a href="#">Контакти</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">CarSales</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="contact.html">Контакти</a>
+            <button class="btn btn-primary" onclick="openModal('loginModal')">Вхід</button>
+        </nav>
+    </div>
 </header>
 
-<section>
-    <h1>Перший екран</h1>
-    <p>Текст по макету</p>
-    <button>Кнопка</button>
+<section class="hero">
+    <div class="container">
+        <h2>Продаж автомобілів вашої мрії</h2>
+        <p>Обирайте авто за доступними цінами та зручними умовами</p>
+        <a href="catalog.html" class="btn btn-primary">Перейти до каталогу</a>
+    </div>
 </section>
+
+<section class="features">
+    <div class="container">
+        <h3>Наші переваги</h3>
+        <ul>
+            <li>Гарантія якості</li>
+            <li>Фінансування та розстрочка</li>
+            <li>Широкий вибір моделей</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CarSales. Всі права захищені.</p>
+    </div>
+</footer>
+
+<!-- Модальне вікно Вхід -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <h2>Вхід</h2>
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="Пароль">
+        <button class="btn btn-primary">Увійти</button>
+        <button class="btn btn-secondary" onclick="closeModal('loginModal')">Закрити</button>
+    </div>
+</div>
 
 <script src="script.js"></script>
 </body>
 </html>
-<!-- Модальне вікно -->
-<div class="modal" id="loginModal">
-  <div class="modal-content">
-    <h2>Вхід</h2>
-    <input type="text" placeholder="Email">
-    <input type="password" placeholder="Пароль">
-    <button>Увійти</button>
-    <button onclick="closeModal()">Закрити</button>
-  </div>
-</div>

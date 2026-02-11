@@ -1,8 +1,7 @@
-console.log("Сайт працює");
-function openModal() {
-  document.getElementById("loginModal").style.display = "flex";
+function openModal(id) {
+    document.getElementById(id).style.display = "flex";
 }
 
-function closeModal() {
-  document.getElementById("loginModal").style.display = "none";
+function closeModal(id) {
+    document.getElementById(id).style.display = "none";
 }

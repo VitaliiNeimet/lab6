@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarSales - Каталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1 class="logo">CarSales</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="contact.html">Контакти</a>
+            <button class="btn btn-primary" onclick="openModal('loginModal')">Вхід</button>
+        </nav>
+    </div>
+</header>
+
+<section class="catalog">
+    <div class="container">
+        <h2>Каталог авто</h2>
+        <div class="car-cards">
+            <div class="card">
+                <img src="images/audi-rs6.jpg" alt="Audi RS6">
+                <h4>Audi RS6</h4>
+                <p>2022, 4.0L, 120 000$</p>
+                <button class="btn btn-primary" onclick="openModal('buyModal')">Купити</button>
+            </div>
+            <div class="card">
+                <img src="images/mercedes-cls-amg63.jpg" alt="Mercedes CLS AMG63">
+                <h4>Mercedes CLS AMG63</h4>
+                <p>2021, 4.0L, 110 000$</p>
+                <button class="btn btn-primary" onclick="openModal('buyModal')">Купити</button>
+            </div>
+            <div class="card">
+                <img src="images/porsche-911.jpg" alt="Porsche 911">
+                <h4>Porsche 911</h4>
+                <p>2022, 3.0L, 130 000$</p>
+                <button class="btn btn-primary" onclick="openModal('buyModal')">Купити</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CarSales. Всі права захищені.</p>
+    </div>
+</footer>
+
+<!-- Модальне вікно Вхід -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <h2>Вхід</h2>
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="Пароль">
+        <button class="btn btn-primary">Увійти</button>
+        <button class="btn btn-secondary" onclick="closeModal('loginModal')">Закрити</button>
+    </div>
+</div>
+
+<!-- Модальне вікно Купівля -->
+<div class="modal" id="buyModal">
+    <div class="modal-content">
+        <h2>Підтвердьте купівлю</h2>
+        <p>Ви дійсно хочете купити автомобіль?</p>
+        <button class="btn btn-primary">Так</button>
+        <button class="btn btn-secondary" onclick="closeModal('buyModal')">Ні</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
